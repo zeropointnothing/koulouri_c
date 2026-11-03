@@ -131,6 +131,7 @@ void main_outputThread(Logger logger, std::deque<std::string> queue, bool should
 
                         queueIndex = preloaded;
                         preloaded = -1;
+                        maximumPos = player.getMaxVPos(); // until it does change 2 >:)
                         std::cout << "\r" << std::flush;
                         logger.log(Logger::Level::INFO, "Next track (preload - reconfigure): " + queue.at(queueIndex));
                         player.play();
